@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-# หลังผูกโดเมนจริงแล้ว เปลี่ยนโดเมนในบรรทัดล่าง
-# Sitemap: https://your-domain.com/sitemap.xml
+Sitemap: https://winkornkan.github.io/before-the-final-day/sitemap.xml

@@ -11,7 +11,7 @@ const SITE_CONFIG = {
   facebookEnUrl: "https://www.facebook.com/beforethefinalday.en",
   tiktokThUrl: "",
   tiktokEnUrl: "",
-  youtubeThUrl: "",
+  youtubeThUrl: "https://www.youtube.com/@beforethefinaldayth",
   youtubeEnUrl: "",
   closingTh: "ขณะนี้คุณรู้ไหมว่า จิตของคุณเป็นกุศลหรือเป็นอกุศล?",
   closingEn: "Right now, do you know whether your mind is wholesome or unwholesome?"
