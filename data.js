@@ -68,7 +68,7 @@ const EPISODES = [
     excerptEn: "A tree doesn't drop its leaves out of weakness—it saves strength so the whole tree can survive.",
     scriptTh: "ลองสังเกตต้นไม้เวลาหน้าแล้งนะครับ...\nมันไม่ได้ทิ้งใบเพราะมันอ่อนแอ\nแต่มันรู้ดีว่า ถ้ายังฝืนเก็บทุกใบไว้ ทั้งต้นอาจจะไปต่อไม่ไหว\nชีวิตเราก็คล้ายกันนะครับ\nบางช่วงที่เราต้องวางงานบางอย่างลง หรือถอยจากความสัมพันธ์ที่ไปต่อไม่ได้...\nในสภาพแวดล้อมและกำลังของเราตอนนี้ มันอาจไม่ได้แปลว่าเราพ่ายแพ้เลย\nแต่มันแปลว่าเรากำลังทำตามฤดูกาล เพื่อเก็บแรงไว้ให้สิ่งที่สำคัญจริงๆ ได้อยู่ต่อครับ",
     scriptEn: "Watch a tree when the dry season comes.\nIt doesn't drop its leaves because it is weak.\nIt knows that holding onto everything could keep the whole tree from surviving.\nOur lives aren't so different.\nSometimes, stepping back from a job or a relationship that can no longer grow... doesn't mean you failed.\nGiven your energy right now, it may simply be your season to save strength for what truly matters.",
-    youtubeIdTh: "",
+    youtubeIdTh: "dBn49bQXDyg",
     youtubeIdEn: ""
   },
   {
