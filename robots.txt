@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# หลังผูกโดเมนจริงแล้ว เปลี่ยนโดเมนในบรรทัดล่าง
+# Sitemap: https://your-domain.com/sitemap.xml
