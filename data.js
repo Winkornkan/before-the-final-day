@@ -9,7 +9,7 @@ const SITE_CONFIG = {
   questionFormUrl: "", // ตัวอย่าง: "https://formspree.io/f/xxxxxxx"
   facebookThUrl: "https://www.facebook.com/beforethefinalday.th",
   facebookEnUrl: "https://www.facebook.com/beforethefinalday.en",
-  tiktokThUrl: "",
+  tiktokThUrl: "https://www.tiktok.com/@beforethefinalday.th",
   tiktokEnUrl: "",
   youtubeThUrl: "https://www.youtube.com/@beforethefinaldayth",
   youtubeEnUrl: "",
