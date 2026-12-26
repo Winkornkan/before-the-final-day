@@ -86,7 +86,7 @@ const EPISODES = [
     excerptEn: "Similar losses never happen inside the same life. Seeing context stops us from rushing healing.",
     scriptTh: "เวลาเห็นใครสักคนเสียใจนานกว่าที่เราคิด...\nเรามักเผลอเปรียบเทียบกับเรื่องของตัวเอง ถูกไหมครับ\nจริงๆ แล้วเหตุการณ์คล้ายกัน แต่ชีวิตที่คนคนนั้นแบกอยู่ไม่เคยเหมือนกันเลยนะครับ\nบางคนกลับบ้านไป ยังเจอเก้าอี้ว่างตัวเดิมทุกเย็น\nบางคนไม่มีเวลาให้นั่งร้องไห้ เพราะพรุ่งนี้เช้าต้องตื่นไปรับผิดชอบทั้งบ้าน\nความเศร้าไม่ได้มีนาฬิกาจับเวลาครับ\nเมื่อเข้าใจบริบทของกันและกันมากขึ้น เราจะไม่รีบเร่งตัวเอง หรือใครให้หายเร็วเกินไป",
     scriptEn: "When someone stays heartbroken longer than we expect... it's easy to compare their pain with our own.\nSimilar losses never happen inside the same life.\nOne person comes home to the same empty chair every evening.\nAnother has no time to cry, because tomorrow morning a whole family depends on them.\nGrief doesn't have a stopwatch.\nWhen we see each other's real context, we stop rushing ourselves—or anyone else—to heal.",
-    youtubeIdTh: "",
+    youtubeIdTh: "FzAzmOMcoMo",
     youtubeIdEn: ""
   },
   {
@@ -104,7 +104,7 @@ const EPISODES = [
     excerptEn: "Knowing time is finite helps us tell apart what is worth carrying and what to gently set down.",
     scriptTh: "เราอาจไม่ได้กลัวความตายมากเท่าที่เราคิดนะครับ\nหลายครั้ง สิ่งที่ทำให้ใจเรากลัวจริงๆ...\nคือกลัวว่าพอเดินมาถึงวันสุดท้ายแล้ว เราจะพบว่าเรายังไม่ได้ใช้ชีวิตในแบบของตัวเองเลย\nลองนึกภาพสัปดาห์ที่ผ่านมาดูนะครับ\nเราใช้เวลาไปเท่าไหร่กับสายตาคนอื่น... กับเรื่องที่ปีหน้าเราก็ลืมไปแล้ว\nการรู้ว่าเวลามีจำกัด ไม่ได้มีไว้ทำให้เราเศร้าครับ\nแต่มันช่วยให้เรากล้าแยกออกว่า อะไรควรแบกต่อ และอะไรที่ควรวางลง",
     scriptEn: "Maybe we don't fear death as much as we think.\nOften, what really scares us is reaching the final day and realizing we never truly lived our own life.\nThink back on this past week.\nHow much time went to worrying about other people's opinions—or things we won't even remember next year?\nKnowing time is limited isn't meant to make us sad.\nIt helps us tell apart what is worth carrying, and what we can gently set down.",
-    youtubeIdTh: "",
+    youtubeIdTh: "KULZaSA2rok",
     youtubeIdEn: ""
   },
   {
@@ -122,7 +122,7 @@ const EPISODES = [
     excerptEn: "Every bend behind you quietly shaped the person who understands life a little better today.",
     scriptTh: "เคยสังเกตแม่น้ำไหมครับ...\nมันไหลผ่านหิน ผ่านโค้งน้ำ ผ่านวันที่แดดแรงและฝนตก... และไม่เคยไหลย้อนกลับมาที่เดิมเลย\nชีวิตเราก็เหมือนกันนะครับ\nบางช่วงที่เราตัดสินใจพลาด หรือบางความสัมพันธ์ที่เดินต่อไปไม่ไหว...\nไม่ได้แปลว่าเวลาที่ผ่านมาทั้งหมดมันสูญเปล่าเลยครับ\nทุกโค้งน้ำที่ผ่านมามันค่อยๆ หล่อให้เราเป็นคนที่เข้าใจชีวิตมากขึ้นในวันนี้",
     scriptEn: "Have you ever watched a river?\nIt moves past stones, sharp bends, sunlight, and storms—and never once flows back.\nOur lives aren't so different.\nA choice that went wrong, or a relationship that couldn't keep going... doesn't mean those years were wasted.\nEvery bend behind you quietly shaped the person who understands life a little better today.",
-    youtubeIdTh: "",
+    youtubeIdTh: "iavdHSoakCw",
     youtubeIdEn: ""
   },
   {
@@ -140,7 +140,7 @@ const EPISODES = [
     excerptEn: "It doesn't mean you are weak—your day simply leaves no room to feel until duties finally stop.",
     scriptTh: "มีคนจำนวนไม่น้อยที่ตอนกลางวันดูเข้มแข็งมาก...\nยิ้มได้ คุยงานได้ แก้ปัญหาให้คนอื่นได้ทุกเรื่อง\nแต่พอปิดประตูห้องตอนกลางคืน กลับน้ำตาไหลออกมาเงียบๆ\nนั่นไม่ได้แปลว่าเขาเสแสร้งหรืออ่อนแอนะครับ\nมันแปลว่าตอนกลางวันเขาต้องทำหน้าที่ให้จบก่อน จึงจะมีพื้นที่ให้หัวใจตัวเองได้รู้สึกจริง\nถ้าคืนนี้คุณเป็นคนคนนั้น ไม่ต้องรีบเข้มแข็งก็ได้ครับ แค่ใจดีกับตัวเองบ้างก็พอ",
     scriptEn: "Some people look remarkably strong all day long.\nThey smile, finish their work, and solve everyone else's problems.\nYet the moment the room gets quiet at night, they cry in silence.\nThat doesn't mean they are faking it or weak.\nIt simply means their day leaves no room to feel—until the duties finally stop.\nIf that's you tonight, you don't have to hurry back to being strong. Just be kind to yourself.",
-    youtubeIdTh: "",
+    youtubeIdTh: "mcS418cdu7w",
     youtubeIdEn: ""
   },
   {
@@ -158,7 +158,7 @@ const EPISODES = [
     excerptEn: "What stays with the mind is the peace we cultivated—and the gentleness we offered along the way.",
     scriptTh: "เราใช้เวลาหลายสิบปีเพื่อสะสมสิ่งต่างๆ...\nทั้งของใช้ ทั้งตำแหน่ง ทั้งคำชื่นชมจากคนอื่น\nสิ่งเหล่านี้ไม่ได้ผิดเลยนะครับ มันช่วยให้ชีวิตในวันนี้เดินต่อได้ง่ายขึ้น\nแต่พอถึงวันสุดท้ายจริงๆ ไม่มีสักอย่างที่เดินข้ามประตูนั้นไปกับเราได้\nสิ่งที่ยังคงอยู่กับใจเราเสมอ คือความสบายใจที่เราเคยสร้าง และความอ่อนโยนที่เราเคยมอบให้ใครไว้",
     scriptEn: "We spend decades collecting things.\nPossessions, titles, and approval from people around us.\nNone of that is wrong—it helps today's life move a little more smoothly.\nYet on the final day, not one of those things walks through the door with us.\nWhat stays with the mind is the peace we cultivated—and the gentleness we offered along the way.",
-    youtubeIdTh: "",
+    youtubeIdTh: "hpJhCSNC3cI",
     youtubeIdEn: ""
   },
   {
